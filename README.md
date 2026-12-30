@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Juana</h1> 
 <h3 align="center">A passionate frontend developer from Argentina</h3> 
 
-- 🔭 I’m currently working on [Ministerio de justicia y DDHH](https://intranet.mjus.gba.gob.ar/) and [Bloom Rocket](https://www.bloom-rocket.ch/)
+- 🔭 I’m currently working on [Ministerio de justicia y DDHH](https://intranet.mjus.gba.gob.ar/)
 - 👨‍💻 All of my projects are available at [my portfolio](https://juanazabaleta.com.ar/)
 - 📫 How to reach me **jjuanazabaleta@gmail.com**
 
